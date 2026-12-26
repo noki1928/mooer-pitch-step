@@ -1,0 +1,15 @@
+*.bin
+!firmware/Mooer-Pitch-Step-Dual-Octave-v1.0-U13.bin
+*.visa
+*.lst
+*.raw
+*.trace
+*.out
+__pycache__/
+.pio/
+.venv/
+target/
+vendor/
+backups/
+program.log
+dsp/entry.txt

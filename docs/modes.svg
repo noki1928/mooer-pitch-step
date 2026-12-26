@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="420" viewBox="0 0 1080 420" role="img" aria-labelledby="title">
+  <title id="title">Ход педали в S&amp;U при максимальном +OCT: унисон, одна и две октавы вверх</title>
+  <rect width="1080" height="420" rx="22" fill="#101d2a"/>
+  <defs>
+    <g id="base">
+      <path d="M-128 24H-48L-24 -14H24L48 24H128L136 47H-136Z" fill="#345064" stroke="#88a0b0" stroke-width="2"/>
+      <path d="M-118 52h34m168 0h34" stroke="#88a0b0" stroke-width="6"/>
+      <circle r="14" fill="#101d2a" stroke="#88a0b0" stroke-width="4"/>
+    </g>
+    <g id="rocker">
+      <path d="M-144 -32H140L147 -17H32L12 8H-12L-32 -17H-144Z" fill="#68e2c3"/>
+      <path d="M-132 -37H130" stroke="#a9fae7" stroke-width="5" stroke-dasharray="9 5"/>
+      <circle r="6" fill="#172836"/>
+    </g>
+  </defs>
+  <g font-family="DejaVu Sans,sans-serif" fill="#f3f8fa">
+    <text x="36" y="52" font-size="29" font-weight="bold">S&amp;U · две октавы вверх</text>
+    <text x="1044" y="50" text-anchor="end" font-size="19" fill="#68e2c3">+OCT MAX   /   110 Гц на входе</text>
+    <path d="M36 78H1044M36 337H1044" stroke="#345064" stroke-width="2"/>
+    <g text-anchor="middle" font-size="20" fill="#bfd1dd">
+      <text x="190" y="119">Пятка</text><text x="540" y="119">Середина</text><text x="890" y="119">Носок</text>
+      <g transform="translate(190 200)"><use href="#base"/><use href="#rocker" transform="rotate(-13)"/></g>
+      <g transform="translate(540 200)"><use href="#base"/><use href="#rocker"/></g>
+      <g transform="translate(890 200)"><use href="#base"/><use href="#rocker" transform="rotate(13)"/></g>
+      <g font-weight="bold" font-size="25" fill="#68e2c3">
+        <text x="190" y="305">0 · 110 Гц</text><text x="540" y="305">+12 · 220 Гц</text><text x="890" y="305">+24 · 440 Гц</text>
+      </g>
+      <text x="540" y="386">UP   0 → +12          /          DOWN   0 → −12          /          S&amp;U   0 → +24 полутона</text>
+    </g>
+  </g>
+</svg>

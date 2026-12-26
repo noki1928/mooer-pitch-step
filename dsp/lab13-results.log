@@ -1,0 +1,35 @@
+UP (110, 165, 220, 330) different samples Lab12 / Lab13: 16123 0 stock peaks [220. 330. 440. 660.]
+UP (82.41, 123.47, 164.81, 207.65) different samples Lab12 / Lab13: 16123 0 stock peaks [164.8 205.9 288.2 415.3]
+UP (110, 138.59, 164.81, 220) different samples Lab12 / Lab13: 16122 0 stock peaks [220.2 248.7 303.3 440. ]
+UP (130.81, 164.81, 196, 261.63) different samples Lab12 / Lab13: 16125 0 stock peaks [261.7 295.8 360.7 523.3]
+UP (196, 246.94, 293.66, 392) different samples Lab12 / Lab13: 16125 0 stock peaks [392.  493.9 587.3 784. ]
+mode 1 sweep max difference 0.0
+mode 2 sweep max difference 0.0
+peak cycles 740772.0
+S&U 0 index 0.0 peak [110.] target 110.0
+S&U 1 index 16.0 peak [128.6] target 130.81
+S&U 2 index 32.0 peak [153.9] target 155.56
+S&U 3 index 48.0 peak [184.1] target 185.0
+S&U 4 index 64.0 peak [220.] target 220.0
+S&U 5 index 80.0 peak [263.2] target 261.63
+S&U 6 index 96.0 peak [312.9] target 311.13
+S&U 7 index 112.0 peak [375.5] target 369.99
+S&U 8 index 128.0 peak [440.] target 440.0
+S&U (110, 165, 220, 330) [ 440.  660.  880. 1320.]
+S&U (82.41, 123.47, 164.81, 207.65) [329.6 493.9 659.2 830.6]
+S&U (110, 138.59, 164.81, 220) [440.  554.4 659.2 880. ]
+S&U (130.81, 164.81, 196, 261.63) [ 523.2  659.2  784.  1046.5]
+S&U (196, 246.94, 293.66, 392) [ 784.   987.8 1174.6 1568. ]
+selector 4 knob 0 peak [110.] expected 110.0
+selector 4 knob 2048 peak [220.] expected 220.04
+selector 4 knob 3900 peak [420.3] expected 411.89
+selector 4 knob 3980 peak [433.2] expected 423.2
+selector 4 knob 4010 peak [440.] expected 427.52
+selector 4 knob 4095 peak [440.] expected 440.0
+selector 4 knob 3980 peak [433.2] expected 423.2
+selector 4 knob 0 peak [110.] expected 110.0
+selector 2 knob 4095 peak [220.] expected 220
+selector 4 knob 4095 peak [440.] expected 440.0
+selector 1 knob 4095 peak [55.] expected 55
+selector 2 knob 4095 peak [220.] expected 220
+selector peak cycles 741108.0
